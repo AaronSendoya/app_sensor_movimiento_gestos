@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MotionRemote</string>
+    <string name="notification_channel_name">Motion channel</string>
+    <string name="notification_channel_desc">Notificaciones para sensores de movimiento</string>
+    <string name="notification_title">Escuchando movimiento</string>
+    <string name="notification_stop">Detener servicio</string>
+</resources>
